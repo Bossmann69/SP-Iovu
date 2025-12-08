@@ -1,0 +1,15 @@
+StoreInventory –proiectul se referă la gestiunea produselor într-un magazin online/fizic
+
+
+
+Funcționalități:
+
+Add product (nume, cantitate, preț)
+
+Edit product
+
+Delete product
+
+View product
+
+Update stock automatic 
